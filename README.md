@@ -55,7 +55,7 @@ To ensure deterministic behavior across the platform, the following interaction 
 1. Install a local web server stack such as **XAMPP**, **MAMP**, or **Laragon**.
 2. Clone this repository inside your server's root directory (e.g., `htdocs` for XAMPP):
    ```bash
-   git clone [https://github.com/HJLeslye/XP-Retro-Games.git](https://github.com/HJLeslye/XP-Retro-Games.git)
+   git clone [https://github.com/AndresJaiTeGang/XP_Retro_Games.git]https://github.com/AndresJaiTeGang/XP_Retro_Games.git)
 3. Start the Apache service from your server control panel.
 Open your web browser and navigate to the local host address:
 
@@ -63,8 +63,7 @@ http://localhost/XP-Retro-Games
 
 ## Contact Details
 
-> **Leslye Hernández Jiménez**
+> **Andres Mendoza**
 > *IT & Communications Engineering*
 >
-> **LinkedIn**: [View Profile](https://www.linkedin.com/in/leslye-hernandez-jimenez)
-> **Email**: [hdezj.leslye@gmail.com](mailto:hdezj.leslye@gmail.com)
+> **Email**: [andresm09872@gmail.com](mailto:andresm09872@gmail.com)
